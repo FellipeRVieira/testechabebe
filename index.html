@@ -32,6 +32,7 @@
 
         <script src="JS/calendario.js" defer></script>
         <script src="JS/fraldas.js" defer></script>
+        <script src="JS/revelar.js" defer></script>
     </head>
 
     <body>
@@ -65,13 +66,13 @@
                         <span>Às 16h</span>
                     </div>
 
-                    <div class="cal">
+                    <div class="cal revelar">
                         <p class="sc" style="font-size:26px">Janeiro 2027</p>
                         <!-- Os dias são criados pelo arquivo JS/calendario.js -->
                         <ol id="calendario" aria-label="Calendário de janeiro de 2027"></ol>
                     </div>
 
-                    <section class="local local-evento" aria-labelledby="onde-sera">
+                    <section class="local local-evento revelar" aria-labelledby="onde-sera">
                         <h3 id="onde-sera">Onde vai ser?</h3>
                         <p class="sc" style="font-family:'Nunito',sans-serif;font-weight:700;font-size:21.4px;line-height:29.7px">Primeira Igreja Batista em Santos Dumont</p>
                         <p style="margin-top:8px">Rua Castelo Branco, 915</p>
@@ -80,7 +81,7 @@
                         <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Castelo+Branco%2C+915%2C+Santos+Dumont%2C+Colatina+-+ES%2C+29706-447" target="_blank" rel="noopener">Ver no mapa</a>
                     </section>
 
-                    <section class="local lista-presentes" aria-labelledby="o-que-levar">
+                    <section class="local lista-presentes revelar" aria-labelledby="o-que-levar">
                         <div class="presentes-icones" aria-hidden="true">
                             <svg viewBox="0 0 56 48"><path d="M8 10h40l-5 13c-2 5-7 9-15 9s-13-4-15-9L8 10Z"/><path d="M14 17h28M22 32l-3 8h18l-3-8"/></svg>
                             <svg viewBox="0 0 52 48"><rect x="7" y="17" width="38" height="25" rx="2"/><path d="M5 17h42v9H5zM26 17v25M26 17c-11 0-12-12-4-12 4 0 4 8 4 12Zm0 0C37 17 38 5 30 5c-4 0-4 8-4 12Z"/></svg>
@@ -103,7 +104,7 @@
                     </section>
 
                     <p class="script fim" style="font-size:38px;margin-top:40px">Esperamos por você!</p>
-                    <svg class="ursinho-final" width="200" height="120" viewBox="0 0 200 120" fill="none" stroke="#B49E8E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                    <svg class="ursinho-final revelar" width="200" height="120" viewBox="0 0 200 120" fill="none" stroke="#B49E8E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
                         <g class="espia">
                             <circle cx="57" cy="42" r="23" fill="#EBDAC8"></circle>
                             <circle cx="57" cy="42" r="11" fill="#F8F1E8" stroke="none"></circle>

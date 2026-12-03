@@ -399,7 +399,56 @@ h2.nomes{
     border:0
 }
 
-.fr summary::-webkit-details-marker{display:none}
+.btn,.fr summary{
+    transition:transform .22s ease,box-shadow .22s ease,background-color .22s ease
+}
+
+.btn:hover,.fr summary:hover{
+    background:#A66F57;
+    box-shadow:0 8px 16px rgba(126,75,55,.24);
+    transform:translateY(-3px)
+}
+
+.btn:active,.fr summary:active{
+    transform:translateY(-1px);
+    box-shadow:0 3px 8px rgba(126,75,55,.2)
+}
+
+.btn:focus-visible,.fr summary:focus-visible{
+    outline:3px solid #E6C7A6;
+    outline-offset:3px
+}
+
+.revelar{
+    opacity:1;transform:none
+}
+
+.js .revelar{
+    opacity:0;
+    transform:translateY(28px);
+    transition:opacity .7s ease,transform .7s cubic-bezier(.22,.8,.3,1)
+}
+
+.js .revelar.visivel{
+    opacity:1;
+    transform:translateY(0)
+}
+
+.ursinho-final.revelar{
+    transform:translateX(-50%)
+}
+
+.js .ursinho-final.revelar{
+    transform:translateX(-50%) translateY(28px)
+}
+
+.js .ursinho-final.revelar.visivel{
+    transform:translateX(-50%) translateY(0)
+}
+
+.fr summary::-webkit-details-marker{
+    display:none
+}
 
 .fr summary:after{
     content:"";
@@ -455,4 +504,4 @@ h2.nomes{
 
 @keyframes abre{from{opacity:0;transform:translateY(-6px)}}
 @keyframes surge{from{opacity:0;transform:translateY(14px) scale(.6)}}
-@media (prefers-reduced-motion:reduce){.nuvem,.hero,.coracao,.fr-box,.fr-box b,.fr-box li,.ursinho-final .espia{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.nuvem,.hero,.coracao,.fr-box,.fr-box b,.fr-box li,.ursinho-final .espia{animation:none!important}.js .revelar{opacity:1;transform:none;transition:none}.js .ursinho-final.revelar{transform:translateX(-50%)}.btn,.fr summary{transition:none}}
