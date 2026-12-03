@@ -1,4 +1,4 @@
-/* Monta o calendário do mês do evento e marca o dia em destaque. */
+/* Monta o calendário do mês do evento e marca o dia com um coração. */
 
 const evento = {
     ano: 2027,
@@ -7,6 +7,12 @@ const evento = {
 };
 
 const diasDaSemana = ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'];
+
+const coracao = `
+    <svg width="52" height="46" viewBox="0 0 52 46" fill="none" aria-hidden="true">
+        <path class="coracao" d="M26 42 C 8 31, 2 22, 5 13 C 9 2, 22 3, 26 13 C 31 2, 45 3, 47 14 C 50 25, 38 35, 24 43" stroke="#C99486" stroke-width="2.8" stroke-linecap="round"></path>
+    </svg>
+`;
 
 function criarCelula(texto, classe) {
     const celula = document.createElement('li');
@@ -36,7 +42,13 @@ function montarCalendario() {
 
     // Dias do mês
     for (let dia = 1; dia <= totalDeDias; dia++) {
-        calendario.appendChild(criarCelula(dia, dia === evento.dia ? 'hoje' : ''));
+        const celula = criarCelula(dia, dia === evento.dia ? 'hoje' : '');
+
+        if (dia === evento.dia) {
+            celula.insertAdjacentHTML('beforeend', coracao);
+        }
+
+        calendario.appendChild(celula);
     }
 }
 
