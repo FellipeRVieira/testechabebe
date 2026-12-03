@@ -248,9 +248,9 @@ h2.nomes{
 .local h3{
     font-family:'Caveat Brush',cursive;
     font-weight:400;
-    font-size:42px;
+    font-size:36px;
     color:#A66F57;
-    margin:34px 0 6px
+    margin:28px 0 6px
 }
 
 .local p{
@@ -258,6 +258,98 @@ h2.nomes{
     font-size:16px;
     line-height:1.3
 }
+
+.local-evento{
+    padding:0 4px 6px
+}
+
+.local-evento h3{
+    margin-top:32px
+}
+
+.local-evento .sc{
+    font-size:15px!important;
+    line-height:1.22!important
+}
+
+.local-evento p:not(.sc){
+    font-size:14px;
+    line-height:1.4
+}
+
+.local-evento .btn{
+    margin-top:14px;
+    padding:10px 24px;
+    font-size:13px
+}
+
+.lista-presentes{
+    box-sizing:border-box;
+    margin:28px auto 0;
+    max-width:304px;
+    min-height:202px;
+    padding:18px 14px 16px;
+    border:1px dashed #CDAE9C;
+    outline:3px solid #F5ECDF;
+    outline-offset:3px;
+    border-radius:12px;
+    background:#FBF1E4
+}
+.presentes-icones{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:11px;
+    color:#B9A491
+}
+
+.presentes-icones svg{
+    width:44px;
+    height:39px;
+    fill:none;
+    stroke:currentColor;
+    stroke-width:1.8;
+    stroke-linecap:round;
+    stroke-linejoin:round
+}
+
+.lista-presentes h3{
+    margin:1px 0 -1px;
+    font-size:38px
+}
+
+.lista-presentes > p{
+    font-size:25px!important;
+    margin:2px 0 0!important
+}
+
+.lista-presentes .fr summary{
+    margin-top:10px;
+    padding:9px 17px;
+    font-size:11px
+}
+
+.lista-presentes .fr-box{background:#fffaf3}
+
+.ursinho-final{
+    display:block;
+    width:200px;
+    height:120px;
+    margin:0;
+    position:absolute!important;
+    z-index:1!important;
+    left:50%;
+    bottom:0;
+    transform:translateX(-50%);
+    pointer-events:none
+}
+
+.ursinho-final .espia{
+    animation:espia 6s ease-in-out infinite;
+    animation-delay:-1.5s
+}
+
+@keyframes espia{0%,100%{transform:translateY(46px)}25%,75%{transform:translateY(0px)}}
 
 .btn,.fr summary{
     display:inline-block;
@@ -332,4 +424,4 @@ h2.nomes{
 
 @keyframes abre{from{opacity:0;transform:translateY(-6px)}}
 @keyframes surge{from{opacity:0;transform:translateY(14px) scale(.6)}}
-@media (prefers-reduced-motion:reduce){.nuvem,.hero,.coracao,.fr-box,.fr-box b,.fr-box li{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.nuvem,.hero,.coracao,.fr-box,.fr-box b,.fr-box li,.ursinho-final .espia{animation:none!important}}

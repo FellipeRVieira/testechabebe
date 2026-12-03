@@ -31,7 +31,9 @@
         <link rel="stylesheet" href="CSS/style.css">
 
         <script src="JS/calendario.js" defer></script>
+        <script src="JS/fraldas.js" defer></script>
     </head>
+
     <body>
         <div class="pg">
             <div class="arco">
@@ -69,17 +71,21 @@
                         <ol id="calendario" aria-label="Calendário de janeiro de 2027"></ol>
                     </div>
 
-                    <div class="local">
-                        <h3>Onde vai ser?</h3>
-                        <p class="sc" style="font-family:'Nunito',sans-serif;font-weight:700;font-size:21.4px;line-height:29.7px">Primeira Igreja Batista<br>em Santos Dumont</p>
+                    <section class="local local-evento" aria-labelledby="onde-sera">
+                        <h3 id="onde-sera">Onde vai ser?</h3>
+                        <p class="sc" style="font-family:'Nunito',sans-serif;font-weight:700;font-size:21.4px;line-height:29.7px">Primeira Igreja Batista em Santos Dumont</p>
                         <p style="margin-top:8px">Rua Castelo Branco, 915</p>
                         <p>Bairro Santos Dumont</p>
                         <p>Colatina - ES, CEP 29706-447</p>
                         <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Castelo+Branco%2C+915%2C+Santos+Dumont%2C+Colatina+-+ES%2C+29706-447" target="_blank" rel="noopener">Ver no mapa</a>
-                    </div>
+                    </section>
 
-                    <div class="local">
-                        <h3>O que levar?</h3>
+                    <section class="local lista-presentes" aria-labelledby="o-que-levar">
+                        <div class="presentes-icones" aria-hidden="true">
+                            <svg viewBox="0 0 56 48"><path d="M8 10h40l-5 13c-2 5-7 9-15 9s-13-4-15-9L8 10Z"/><path d="M14 17h28M22 32l-3 8h18l-3-8"/></svg>
+                            <svg viewBox="0 0 52 48"><rect x="7" y="17" width="38" height="25" rx="2"/><path d="M5 17h42v9H5zM26 17v25M26 17c-11 0-12-12-4-12 4 0 4 8 4 12Zm0 0C37 17 38 5 30 5c-4 0-4 8-4 12Z"/></svg>
+                        </div>
+                        <h3 id="o-que-levar">O que levar?</h3>
                         <p style="font-family:'Caveat Brush',cursive;font-size:44px;line-height:1;color:#A66F57;margin-top:-2px">Fralda ou mimo</p>
                         <details class="fr">
                             <summary>Sugestões de fraldas</summary>
@@ -94,9 +100,26 @@
                                 </ul>
                             </div>
                         </details>
-                    </div>
+                    </section>
 
-                    <p class="script fim" style="font-size:46px;margin-top:40px">Esperamos por você!</p>
+                    <p class="script fim" style="font-size:44px;margin-top:40px">Esperamos por você!</p>
+                    <svg class="ursinho-final" width="200" height="120" viewBox="0 0 200 120" fill="none" stroke="#B49E8E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                        <g class="espia">
+                            <circle cx="57" cy="42" r="23" fill="#EBDAC8"></circle>
+                            <circle cx="57" cy="42" r="11" fill="#F8F1E8" stroke="none"></circle>
+                            <circle cx="143" cy="42" r="23" fill="#EBDAC8"></circle>
+                            <circle cx="143" cy="42" r="11" fill="#F8F1E8" stroke="none"></circle>
+                            <circle cx="100" cy="82" r="54" fill="#EBDAC8"></circle>
+                            <ellipse cx="100" cy="104" rx="27" ry="20" fill="#F8F1E8"></ellipse>
+                            <ellipse cx="100" cy="95" rx="10" ry="7" fill="#857061" stroke="none"></ellipse>
+                            <path d="M100 101 V109 M90 110 C 94 116, 99 115, 100 109 C 101 115, 106 116, 110 110"></path>
+                            <ellipse cx="79" cy="75" rx="5.5" ry="5.5" fill="#6E5A4E" stroke="none"><animate attributeName="ry" dur="4.6s" repeatCount="indefinite" values="5.5;5.5;0.55;5.5" keyTimes="0;0.92;0.95;1"></animate></ellipse>
+                            <ellipse cx="121" cy="75" rx="5.5" ry="5.5" fill="#6E5A4E" stroke="none"><animate attributeName="ry" dur="4.6s" repeatCount="indefinite" values="5.5;5.5;0.55;5.5" keyTimes="0;0.92;0.95;1"></animate></ellipse>
+                        </g>
+                        <ellipse cx="42" cy="118" rx="22" ry="17" fill="#EBDAC8"></ellipse>
+                        <ellipse cx="158" cy="118" rx="22" ry="17" fill="#EBDAC8"></ellipse>
+                        <path d="M36 105 V112 M47 105 V112 M153 105 V112 M164 105 V112"></path>
+                    </svg>
                     <div class="base"></div>
                 </div>
 
