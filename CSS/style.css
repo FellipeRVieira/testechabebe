@@ -380,6 +380,15 @@ h2.nomes{
 
 .script.fim{max-width:100%;overflow-wrap:break-word}
 
+.confirmacao{
+    margin:40px auto 0;
+    max-width:280px;
+    color:#8F5B45;
+    font-family:'Nunito',sans-serif;
+    font-size:15px;
+    line-height:1.15
+}
+
 @keyframes espia{0%,100%{transform:translateY(46px)}25%,75%{transform:translateY(0px)}}
 
 .btn,.fr summary{
